@@ -1,0 +1,2 @@
+plt.hist(df['Amount'])
+plt.show()
